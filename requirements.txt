@@ -1,0 +1,6 @@
+# Add project dependencies here, e.g.:
+fastapi>=0.95
+uvicorn[standard]>=0.20
+httpx>=0.24
+# Optional: redis, torch, transformers
+
